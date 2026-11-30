@@ -1,0 +1,8 @@
+# Reference image (third-party work, not part of the game)
+*.jpg
+
+# OS
+.DS_Store
+
+# Chief work log (kept local, not published)
+docs/HANDOFF.md
